@@ -1,0 +1,23 @@
+# Local secrets and generated data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.pytest_cache/
+dist/
+build/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+data/
+outputs/
+checkpoints/
+.DS_Store
+Thumbs.db
