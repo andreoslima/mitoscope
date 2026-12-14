@@ -1,7 +1,7 @@
-# Local secrets and generated data
 .env
 .env.*
 !.env.example
+.installation-id
 *.pem
 *.key
 __pycache__/
@@ -17,6 +17,7 @@ build/
 *.sqlite3
 *.db
 data/
+local-data/
 outputs/
 checkpoints/
 .DS_Store

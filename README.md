@@ -1,50 +1,37 @@
-# MitoScope
+# MitoScope — Open Scientific Edition
 
-**MitoScope v1.0 — Open Scientific Edition**
+**v1.0 | build 1.0.0-rc.1 | [Apache-2.0](LICENSE)**
 
-Integrated scientific platform for mitochondrial genome retrieval, characterization, visualization and comparative mitogenomics.
+Integrated local scientific platform for mitochondrial genome retrieval, characterization, visualization and comparative mitogenomics.
 
-> **Publication status:** The first local version has been functionally tested by the project founder. This repository is being prepared for distribution; the verified installation archive, source code, license and release-specific validation records have not yet been published here. Do not use this repository as an installation source until those materials are available.
+## Modules
+- **Recover:** NCBI Entrez taxon/Boolean queries, complete/any/minimum-length modes, batched retrieval, mitochondrial gene characterization, GenBank and Excel exports, optional PubMed references and resumable jobs.
+- **MitoBox:** GenBank import or shared library selection, gene normalization, sample ordering, configurable anchors and classes, schematic gene-order/orientation figures, TSV/XLSX tables, count/presence/orientation/length matrices, circular adjacency, four distances, PCoA/NMDS, clustering and heatmaps. Figures are schematic, not physical-scale maps.
 
-## Scientific motivation
+## Install on Windows
+1. [Download source ZIP](https://github.com/andreoslima/mitoscope/archive/refs/heads/main.zip) or clone the repository.
+2. Extract the entire archive into a dedicated directory. Start Docker Desktop in Linux container mode. Internet access is needed to build images and install dependencies.
+3. Run `MitoScope.bat`, choose **1 Iniciar** (Start). The launcher builds the containers, creates an installation-specific identity and local port, waits for health checks and opens the browser.
+4. In **Sistema**, configure a valid NCBI email and optional API key. Recover or import GenBank records; send selected records to MitoBox. Results are available in **Execuções**.
+5. Stop/restart using the launcher. Preserve the volume, .env and .installation-id.
 
-Mitochondrial genomes provide a valuable resource for comparative genomics, evolutionary biology, biodiversity research and molecular systematics. Retrieving public records, standardizing their annotations and preparing comparative gene-order figures can involve repetitive manual work. MitoScope brings two previously developed scientific workflows together in a local application.
-
-## Scientific modules
-
-| Module | Purpose |
-| --- | --- |
-| **Recover** | Retrieval of mitochondrial genome records and associated metadata from NCBI, with gene characterization and structured exports. |
-| **MitoBox** | Comparative visualization of mitochondrial gene architecture, gene order and orientation, and associated analytical outputs. |
-
-The design connects the two modules through a shared mitogenome library and also supports independent GenBank input for comparative analysis. The implementation is based on the earlier Recover V18 and MitoBox V13 scientific tools. See [scientific background](docs/SCIENTIFIC_BACKGROUND.md) for the distinction between documented research applications and release-specific validation.
-
-## Distribution and reproducibility
-
-MitoScope is designed for local execution using Docker, with a Windows launcher and container-managed dependencies. No paid AI service is required by the project design. The distribution is intended to contain the application source, container definitions, installation documentation and a versioned ZIP archive.
-
-Exact installation commands, supported versions, available export formats and test results will be documented against the verified release rather than inferred from development requirements.
+Docker Compose uses FastAPI, a separate worker, SQLite and Nginx. No host Python/Node or paid AI service is required. Current interface: Portuguese (Brazil). See [user guide](docs/USER_GUIDE.md).
 
 ## Research context
+The platform integrates earlier Recover V18 and MitoBox V13 workflows. The retrieval project dates to 2025; the integrated edition was developed in December 2026. The founder reports prior research use, including one completed and one ongoing undergraduate Biological Sciences project.
 
-The project founder reports previous use of the underlying tools in mitochondrial genomics research, including undergraduate research in Biological Sciences (one completed and one ongoing final-year project). The following publication and public GenBank accessions provide scientific context:
+Related publication: Lima et al. (2026), *First Complete Mitochondrial Genomes of the Invasive Mussel Perna viridis from Brazil and the Southwestern Atlantic*, Biology 15(14), 1199. [DOI](https://doi.org/10.3390/biology15141199). Public example records: [PZ507420](https://www.ncbi.nlm.nih.gov/nuccore/PZ507420), [PZ507421](https://www.ncbi.nlm.nih.gov/nuccore/PZ507421). This is related research, not a claim that the paper names MitoScope or that the integrated release reproduces the entire study.
 
-- Lima et al. (2026). *First Complete Mitochondrial Genomes of the Invasive Mussel Perna viridis from Brazil and the Southwestern Atlantic*. Biology, 15(14), 1199. [DOI: 10.3390/biology15141199](https://doi.org/10.3390/biology15141199).
-- NCBI GenBank: [PZ507420](https://www.ncbi.nlm.nih.gov/nuccore/PZ507420) and [PZ507421](https://www.ncbi.nlm.nih.gov/nuccore/PZ507421).
-
-The publication is related scientific evidence, not a claim that it cites MitoScope by name or that the integrated release reproduces the entire study.
-
-## Scope and limitations
-
-The scientific edition focuses on mitochondrial genome retrieval and comparative analysis. Primer design and unrelated proprietary modules are outside its scope. Annotation quality depends on the underlying records; automated characterization and comparative figures require scientific interpretation. NCBI access is subject to its service policies.
+## Validation
+The founder reports successful local functional testing. Fifteen automated tests passed in a fresh Linux execution during publication review using synthetic records and mocked NCBI responses. Full scientific parity, live NCBI in the review environment, exhaustive Windows/Docker validation and security testing are not independently certified. Scientific preview: review annotations and outputs before drawing conclusions.
 
 ## Documentation
+- [User guide](docs/USER_GUIDE.md)
+- [Scientific background](docs/SCIENTIFIC_BACKGROUND.md)
+- [Validation and provenance](docs/RELEASE_STATUS.md)
+- [Third-party licenses](docs/THIRD_PARTY.md)
+- [Português](docs/README.pt-BR.md)
+- [Contributing](CONTRIBUTING.md)
+- [Citation metadata](CITATION.cff)
 
-- [Scientific background and public reference data](docs/SCIENTIFIC_BACKGROUND.md)
-- [Release and validation status](docs/RELEASE_STATUS.md)
-- [Português (Brasil)](docs/README.pt-BR.md)
-- [Contribution guidelines](CONTRIBUTING.md)
-
-## Citation and licensing
-
-Please reference the related scientific publication when relevant to your research. A software-specific citation and license will be provided with the verified distribution. Public repository visibility alone does not grant an open-source license; the license is pending confirmation by the rights holder.
+No primer design or unrelated proprietary modules are included. Source and scientific baselines are provided for reproducibility. Cite the software version and relevant research.

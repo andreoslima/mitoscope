@@ -1,14 +1,9 @@
-# MitoScope — edição científica
+# MitoScope — edição científica aberta
 
-Plataforma integrada para recuperação, caracterização, visualização e análise comparativa de genomas mitocondriais.
+Versão 1.0, build 1.0.0-rc.1. Licença Apache-2.0. Integra Recover V18 e MitoBox V13 para recuperação e análise comparativa de mitogenomas.
 
-- **Recover:** recuperação de registros do NCBI, caracterização e exportação.
-- **MitoBox:** visualização comparativa de arquitetura e ordem gênica mitocondrial.
+Instale Docker Desktop (containers Linux), extraia o ZIP completo do GitHub, execute MitoScope.bat e escolha 1 Iniciar. Configure e-mail NCBI válido em Sistema. Recupere ou importe GenBank, selecione registros no banco e envie ao MitoBox. Resultados em Execuções. Não apague volumes ou arquivos de identidade da instalação.
 
-O projeto reúne ferramentas científicas anteriores, com desenvolvimento iniciado antes da edição integrada. A primeira versão local foi testada funcionalmente pelo fundador. O código-fonte e o pacote de instalação homologado ainda aguardam publicação neste repositório.
+O fundador relata teste funcional local bem-sucedido. Quinze testes automatizados passaram na revisão de publicação; validação científica integral e testes reais NCBI não foram certificados independentemente. Consulte [guia](USER_GUIDE.md), [validação](RELEASE_STATUS.md) e [licenças](THIRD_PARTY.md).
 
-A distribuição prevista utiliza Docker e inicializador Windows. O escopo não inclui desenho de primers ou módulos comerciais futuros.
-
-Referência científica relacionada: https://doi.org/10.3390/biology15141199. Registros públicos: PZ507420 e PZ507421. Consulte a [documentação científica](SCIENTIFIC_BACKGROUND.md) e o [estado da publicação](RELEASE_STATUS.md).
-
-A licença definitiva ainda está pendente. A visibilidade pública não equivale a uma licença de código aberto.
+Referência relacionada: https://doi.org/10.3390/biology15141199. Registros públicos PZ507420 e PZ507421. Sem desenho de primers ou módulos comerciais futuros.

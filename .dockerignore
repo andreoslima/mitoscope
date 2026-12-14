@@ -1,0 +1,8 @@
+.git
+baseline
+docs
+tests
+.env
+__pycache__
+**/__pycache__
+local-data
