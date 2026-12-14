@@ -1,15 +1,19 @@
 cff-version: 1.2.0
-message: "If you use MitoScope, please cite this software and relevant scientific literature."
+message: "If you use MitoScope, please cite this software version and relevant scientific literature."
 title: "MitoScope — Open Scientific Edition"
 type: software
 authors:
-  - name: "MitoScope contributors"
+  - family-names: "Lima"
+    given-names: "André Oliveira Souza"
 version: "1.0.0-rc.1"
+date-released: 2026-12-14
 license: Apache-2.0
 repository-code: "https://github.com/andreoslima/mitoscope"
-abstract: "Integrated local platform for mitochondrial genome retrieval and comparative mitogenomics."
+url: "https://github.com/andreoslima/mitoscope/releases/tag/v1.0.0-rc.1"
+abstract: "Local open-source platform integrating mitochondrial genome retrieval and comparative mitogenomics workflows."
 keywords:
   - mitogenomics
   - mitochondrial genomes
   - gene order
+  - biodiversity
   - bioinformatics
