@@ -28,6 +28,7 @@ The founder reports successful local functional testing. Fifteen automated tests
 ## Documentation
 - [User guide](docs/USER_GUIDE.md)
 - [Scientific background](docs/SCIENTIFIC_BACKGROUND.md)
+- [Scientific, educational and societal impact / SDGs](docs/IMPACT_AND_SDG.md)
 - [Validation and provenance](docs/RELEASE_STATUS.md)
 - [Third-party licenses](docs/THIRD_PARTY.md)
 - [Português](docs/README.pt-BR.md)
